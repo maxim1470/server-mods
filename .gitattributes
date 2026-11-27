@@ -1,0 +1,2 @@
+*.jar binary -diff
+*.sha256 text eol=lf

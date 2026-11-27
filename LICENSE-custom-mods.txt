@@ -1,0 +1,13 @@
+Custom mods - all rights reserved
+
+Copyright (c) 2026 excal1bur. All rights reserved.
+
+The mods listed as custom in MODS-NOTICE.md may not be copied, modified, merged,
+published, redistributed, sublicensed or sold without prior written permission from the
+copyright holder.
+
+Exception: where a jar's own metadata declares a different licence (for example
+GPL-3.0-only or MIT), that licence governs that jar and takes precedence over this file.
+This file does not and cannot re-license third-party mods.
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
